@@ -12,3 +12,13 @@ El sistema se compone de las siguientes entidades principales:
 - **Almacén**: Lugares físicos o virtuales donde se almacenan productos.
 
 Las relaciones se implementan con claves foráneas y constraints en PostgreSQL.
+
+
+
+# Diagrama de clases
+
+![Diagrama de Clases](https://github.com/user-attachments/assets/9cb2aea4-63e3-40e9-8b54-7cc59c4ead6f)
+
+# Diagrama Entidad Relación
+
+![ModeloEntidadRelacionStyx](https://github.com/user-attachments/assets/e2432a64-eead-4a22-88c8-5edac9e42874)
