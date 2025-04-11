@@ -22,3 +22,8 @@ Las relaciones se implementan con claves foráneas y constraints en PostgreSQL.
 # Diagrama Entidad Relación
 
 ![ModeloEntidadRelacionStyx](https://github.com/user-attachments/assets/e2432a64-eead-4a22-88c8-5edac9e42874)
+
+# Diagrama de despliegue
+
+![Diagrama de Despliegue](https://github.com/user-attachments/assets/51464bff-eb42-4425-b353-639e435444cb)
+
