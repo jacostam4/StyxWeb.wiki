@@ -3,7 +3,7 @@
 |nombre|correo|rol|
 |-----:|---------|------|
 |Juan Camilo Acosta Mahecha|jacostam4@ucentral.edu.co|Desarrollador|
-|Vinni|vinni9@gmail.com|Asesor|
+
 
 Styx - Este repositorio contiene el backend de la plataforma de comercio electrónico para una tienda de skate, desarrollado en Java con Spring Boot.
 
