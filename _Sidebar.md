@@ -27,5 +27,6 @@
   - [HU008](HU008) - Filtrar por Categoría
 
 # Daily
-- [Daily spring semana 1](Sprint1)
+- [Daily spring 1](Sprint1)
+- [Daily spring 2](Sprint2)
 
