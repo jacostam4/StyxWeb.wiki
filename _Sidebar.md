@@ -15,7 +15,7 @@
   - [HU002](HU002) - Autenticación con JWT
 
 - [Sprint 2](Sprint2)
-  - [HU003](HU003) - Navegación de Productos
+  - [HU003](HU003) - Catálogo de Productos
   - [HU004](HU004) - Gestión de Inventario (Admin)
 
 - [Sprint 3](Sprint3)
