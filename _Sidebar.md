@@ -16,7 +16,7 @@
 
 - [Sprint 2](Sprint2)
   - [HU003](HU003) - Catálogo de Productos
-  - [HU004](HU004) - Gestión de Inventario (Admin)
+  - [HU004](HU004) - Creación de Productos
 
 - [Sprint 3](Sprint3)
   - [HU005](HU005) - Agregar al Carrito
