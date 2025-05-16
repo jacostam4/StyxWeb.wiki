@@ -15,16 +15,24 @@
   - [HU002](HU002) - Autenticación con JWT
 
 - [Sprint 2](Sprint2)
-  - [HU003](HU003) - Catálogo de Productos
-  - [HU004](HU004) - Creación de Productos
+  - [HU003](HU003) - Catálogo de productos
+  - [HU004](HU004) - Creación de productos
 
 - [Sprint 3](Sprint3)
   - [HU005](HU005) - Ver detalle de productos
-  - [HU006](HU006) - Crear Pedido y Factura
+  - [HU006](HU006) - Actualizar productos
 
 - [Sprint 4](Sprint4)
   - [HU007](HU007) - Subida y Visualización de Imágenes
   - [HU008](HU008) - Filtrar por Categoría
+
+- [Sprint 5](Sprint5)
+  - [HU009](HU008) - Subida y Visualización de Imágenes
+  - [HU010](HU009) - Filtrar por Categoría
+
+- [Sprint 6](Sprint6)
+  - [HU011](HU011) - Subida y Visualización de Imágenes
+
 
 # Daily
 - [Daily spring 1](Sprint1)
