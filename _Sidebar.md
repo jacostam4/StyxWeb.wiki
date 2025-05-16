@@ -19,7 +19,7 @@
   - [HU004](HU004) - Creación de Productos
 
 - [Sprint 3](Sprint3)
-  - [HU005](HU005) - Agregar al Carrito
+  - [HU005](HU005) - Ver detalle de productos
   - [HU006](HU006) - Crear Pedido y Factura
 
 - [Sprint 4](Sprint4)
