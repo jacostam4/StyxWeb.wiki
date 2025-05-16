@@ -1,18 +1,24 @@
 # 📌 Backlog
 
-
 - [Sprint 1](Sprint1)
   - [HU001](HU001) - Registro de Usuario
   - [HU002](HU002) - Autenticación con JWT
 
 - [Sprint 2](Sprint2)
-  - [HU003](HU003) - Navegación de Productos
-  - [HU004](HU004) - Gestión de Inventario (Admin)
+  - [HU003](HU003) - Catálogo de productos
+  - [HU004](HU004) - Creación de productos
 
 - [Sprint 3](Sprint3)
-  - [HU005](HU005) - Agregar al Carrito
-  - [HU006](HU006) - Crear Pedido y Factura
+  - [HU005](HU005) - Ver detalle de productos
+  - [HU006](HU006) - Actualizar productos
 
 - [Sprint 4](Sprint4)
-  - [HU007](HU007) - Subida y Visualización de Imágenes
-  - [HU008](HU008) - Filtrar por Categoría
+  - [HU007](HU007) - Crear inventario
+  - [HU008](HU008) - Editar inventario
+
+- [Sprint 5](Sprint5)
+  - [HU009](HU009) - Agregar al carrito
+  - [HU010](HU010) - Ver resumen del carrito
+
+- [Sprint 6](Sprint6)
+  - [HU011](HU011) - Finalizar compra
