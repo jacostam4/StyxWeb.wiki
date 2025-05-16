@@ -1,11 +1,11 @@
-# 🖼 Sprint 4 - Multimedia y Filtros
+# 🚀 Sprint 4 - Control de Inventario
 
 ## 🎯 Objetivo del Sprint
-Agregar soporte para archivos multimedia en productos y mejorar la experiencia de usuario con filtros por categoría.
+Gestionar el stock mediante la creación y edición del inventario por producto y talla.
 
 ## 📌 Historias de Usuario
 
-| Código   | Nombre                            | Estado     | Responsable                 |
-|----------|-----------------------------------|------------|-----------------------------|
-| [HU007](HU007) | Subida y Visualización de Imágenes | 📝 Pendiente  | Juan Camilo Acosta Mahecha |
-| [HU008](HU008) | Filtrar por Categoría             | 📝 Pendiente  | Juan Camilo Acosta Mahecha |
+| Código       | Nombre                   | Estado        | Responsable                 |
+|--------------|--------------------------|---------------|-----------------------------|
+| [HU007](HU007) | Crear inventario            | pendiente | Juan Camilo Acosta Mahecha |
+| [HU008](HU008) | Editar inventario           | pendiente | Juan Camilo Acosta Mahecha |
