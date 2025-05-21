@@ -7,5 +7,5 @@ Permitir el registro inicial de inventario y la edición del stock por talla y a
 
 | Código       | Nombre               | Estado        | Responsable                 |
 |--------------|----------------------|---------------|-----------------------------|
-| [HU007](HU007) | Crear inventario      | ⏳ Pendiente  | Juan Camilo Acosta Mahecha |
+| [HU007](HU007) | Crear inventario      | En progreso  | Juan Camilo Acosta Mahecha |
 | [HU008](HU008) | Editar inventario     | ⏳ Pendiente  | Juan Camilo Acosta Mahecha |
