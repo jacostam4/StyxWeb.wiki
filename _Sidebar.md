@@ -36,3 +36,4 @@
 # Daily
 - [Daily Sprint 1](Sprint1)
 - [Daily Sprint 2](Sprint2)
+- [Daily Sprint 3](Sprint3)
